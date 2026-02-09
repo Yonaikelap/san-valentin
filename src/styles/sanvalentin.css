@@ -1,0 +1,353 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== PANTALLA INICIO ===== */
+.inicio {
+  min-height: 100dvh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  animation: fadeIn 0.6s ease-in;
+}
+
+.card-inicio {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  margin-top: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.foto-entrar {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.foto-entrar:hover {
+  transform: scale(1.05);
+}
+
+.btn-entrar {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(45deg, #ff4d6d, #ff758c);
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-entrar:hover {
+  transform: scale(1.05);
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.container {
+  min-height: 100dvh;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  animation: fadeIn 0.6s ease-in;
+}
+
+/* ===== TARJETA ===== */
+.card {
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  max-width: 420px;
+  width: 90%;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  transition: 0.4s;
+  z-index: 2;
+}
+
+.card.aceptado {
+  animation: latido 0.6s infinite alternate;
+}
+
+@keyframes latido {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+
+h1 {
+  color: #ff4d6d;
+  animation: aparecer 1.5s ease;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mensaje {
+  margin: 15px 0;
+  color: #444;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  position: relative;
+}
+
+button {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-si {
+  background: linear-gradient(45deg, #ff4d6d, #ff758c);
+  color: white;
+  box-shadow: 0 5px 15px rgba(255,77,109,0.4);
+}
+
+.btn-si:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 25px rgba(255,77,109,0.6);
+}
+
+.btn-si:active {
+  transform: scale(0.98);
+}
+
+.btn-no {
+  background-color: #ddd;
+  position: relative;
+}
+
+.btn-no:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.respuesta {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #ff4d6d;
+  font-weight: bold;
+}
+
+/* ===== CORAZONES ===== */
+.hearts::before,
+.hearts::after {
+  content: "❤️ ❤️ ❤️ ❤️ ❤️";
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  animation: float 10s linear infinite;
+  opacity: 0.3;
+}
+
+.hearts::after {
+  animation-delay: 5s;
+}
+
+@keyframes float {
+  from { transform: translateY(100vh); }
+  to { transform: translateY(-100vh); }
+}
+
+/* ===== CARTA ===== */
+.carta-container {
+  min-height: 100dvh;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.8s ease-in;
+}
+
+.carta-card {
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.carta-card h1 {
+  color: #ff4d6d;
+  margin-bottom: 20px;
+}
+
+.carta-card p {
+  color: #444;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+.final {
+  margin-top: 20px;
+  color: #ff4d6d;
+  animation: latido 1s infinite alternate;
+}
+
+.btn-volver {
+  background: linear-gradient(45deg, #ff4d6d, #ff758c);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(255,77,109,0.4);
+  font-size: 16px;
+}
+
+.btn-volver:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 25px rgba(255,77,109,0.6);
+}
+
+.btn-volver:active {
+  transform: scale(0.98);
+}
+
+/* ===== INTRO VIDEO ===== */
+.intro-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100dvh;
+  background: radial-gradient(circle, #100f0f 40%, #111);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-intro {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.texto-intro {
+  position: absolute;
+  bottom: 40px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  animation: fadeIn 2s ease;
+}
+
+.texto-intro h1 {
+  font-size: 32px;
+}
+
+.texto-intro p {
+  opacity: 0.8;
+}
+
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(10px);
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .card {
+    padding: 30px;
+    max-width: 90%;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .foto-entrar {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+    max-width: 95%;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .botones {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  button {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 16px;
+  }
+
+  .foto-entrar {
+    width: 150px;
+    height: 150px;
+  }
+
+  .card-inicio {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .texto-intro h1 {
+    font-size: 20px;
+  }
+
+  .texto-intro p {
+    font-size: 13px;
+  }
+
+  .carta-card {
+    padding: 25px;
+  }
+
+  .carta-card p {
+    font-size: 16px;
+  }
+}
