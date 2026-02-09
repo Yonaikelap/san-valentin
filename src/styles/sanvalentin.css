@@ -119,6 +119,26 @@ h1 {
   justify-content: center;
   gap: 15px;
   position: relative;
+  flex-wrap: wrap;
+}
+.btn-no {
+  background-color: #ddd;
+  position: relative;
+  z-index: 1;
+}
+.btn-si {
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 480px) {
+  .botones {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+  }
 }
 
 button {
